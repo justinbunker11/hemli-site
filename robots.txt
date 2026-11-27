@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hemliapp.com/sitemap.xml

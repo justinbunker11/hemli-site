@@ -19,7 +19,7 @@
 </head>
 <body>
 <main class="wide">
-<nav><a href="index.html"><img class="mark" src="logo.png" alt="" width="30" height="30">Hemli</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a class="dl" href="https://apps.apple.com/app/apple-store/id6835571763?pt=129813299&amp;ct=website&amp;mt=8">Download</a></nav>
+<nav><a href="index.html"><svg class="mark draw" viewBox="0 0 512 512" width="34" height="34" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M97 235 241 105 313 168"/><path pathLength="1" d="M145 240V380q0 20 20 20H340q20 0 20-20V215l56 48"/><path class="ck" pathLength="1" d="M188 252 240 320 403 104"/></g></svg>Hemli</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a class="dl" href="https://apps.apple.com/app/apple-store/id6835571763?pt=129813299&amp;ct=website&amp;mt=8">Download</a></nav>
 
 <section class="hero">
   <div>
@@ -30,15 +30,15 @@
     <p class="sub">Free for iPhone. No account needed.</p>
   </div>
 
-  <div class="phone" aria-hidden="true">
+  <div class="phone" id="demo">
     <p class="hi">Good morning</p>
     <p class="ttl">Your home</p>
-    <div class="ring"><div class="dial"><i>78%</i></div><p><b>Home health</b>A few things need you this week.</p></div>
-    <p class="lbl">Coming up</p>
-    <div class="task late"><div class="box"></div>Change the HVAC air filter<span>Today</span></div>
-    <div class="task"><div class="box"></div>Test smoke and CO alarms<span>5 min</span></div>
-    <div class="task"><div class="box"></div>Clean the gutters<span>This weekend</span></div>
-    <div class="task"><div class="box done"></div>Get an oil change<span>Done</span></div>
+    <div class="ring"><div class="dial" id="dial"><i id="pct">78%</i></div><p><b>Home health</b><span id="msg">A few things need you this week.</span></p></div>
+    <p class="lbl">Coming up <em class="try">Try it: tap a task</em></p>
+    <button type="button" class="task late" aria-pressed="false"><span class="box"></span>Change the HVAC air filter<span class="when">Today</span></button>
+    <button type="button" class="task" aria-pressed="false"><span class="box"></span>Test smoke and CO alarms<span class="when">5 min</span></button>
+    <button type="button" class="task" aria-pressed="false"><span class="box"></span>Clean the gutters<span class="when">This weekend</span></button>
+    <button type="button" class="task done" aria-pressed="true"><span class="box"></span>Get an oil change<span class="when">Done</span></button>
   </div>
 </section>
 
@@ -47,13 +47,15 @@
   <p>Owning a home comes with a long list of small jobs that are easy to forget until something breaks. Hemli tells you what's due, when it's due, and keeps a record of what you've done.</p>
 </div>
 
+<div class="freeze reveal"><span class="tag">New &amp; free</span><div><h3>Freeze alerts</h3><p>When a freeze is in your forecast, Hemli tells you the day before what to do: drip a faucet, open the sink cabinets, unhook the hoses.</p></div></div>
+
 <section class="grid">
-  <div class="card"><h3>Ready-made checklists</h3><p>Start with lists written for real homes and cars, then add only what fits your life.</p></div>
-  <div class="card"><h3>Reminders that find you</h3><p>Get a nudge when a task is due, so nothing slips. Set how often it repeats.</p></div>
-  <div class="card"><h3>A clean calendar</h3><p>See everything on your list at a glance, laid out by date.</p></div>
-  <div class="card"><h3>History you can trust</h3><p>Log when you last did a task, add notes like filter size or tire pressure, and look back later.</p></div>
-  <div class="card"><h3>Home and car</h3><p>Filters and alarms to oil changes and registration, all in one app.</p></div>
-  <div class="card"><h3>Private by design</h3><p>Your information stays on your device. No account, no login, no tracking.</p></div>
+  <div class="card reveal"><h3>Ready-made checklists</h3><p>Start with lists written for real homes and cars, then add only what fits your life.</p></div>
+  <div class="card reveal"><h3>Reminders that find you</h3><p>Get a nudge when a task is due, so nothing slips. Set how often it repeats.</p></div>
+  <div class="card reveal"><h3>A clean calendar</h3><p>See everything on your list at a glance, laid out by date.</p></div>
+  <div class="card reveal"><h3>History you can trust</h3><p>Log when you last did a task, add notes like filter size or tire pressure, and look back later.</p></div>
+  <div class="card reveal"><h3>Home and car</h3><p>Filters and alarms to oil changes and registration, all in one app.</p></div>
+  <div class="card reveal"><h3>Private by design</h3><p>Your information stays on your device. No account, no login, no tracking.</p></div>
 </section>
 
 <h2>Checklists inside</h2>
@@ -81,5 +83,31 @@
 
 <footer>&copy; 2026 Justin Bunker &middot; <a href="support.html">Support</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a> &middot; <a href="gear.html">Gear</a> &middot; <a href="mailto:hemli.support@gmail.com">hemli.support@gmail.com</a><br>Apple and App Store are trademarks of Apple Inc.</footer>
 </main>
+<script>
+(function(){
+  var demo=document.getElementById('demo'); if(!demo) return;
+  var tasks=demo.querySelectorAll('.task'), dial=document.getElementById('dial'), pct=document.getElementById('pct');
+  var shown=78;
+  function target(){var d=demo.querySelectorAll('.task.done').length;return Math.min(100,70+d*8+(d===tasks.length?-2:0));}
+  function paint(v){pct.textContent=v+'%';var m=document.getElementById('msg');if(m)m.textContent=v>=98?'All caught up. Nice work.':'A few things need you this week.';dial.style.background='conic-gradient(#EEAC28 0 '+v+'%,rgba(255,255,255,.22) 0)';}
+  function animate(){var t=target();var step=function(){if(shown===t)return;shown+=shown<t?1:-1;paint(shown);requestAnimationFrame(step);};step();}
+  tasks.forEach(function(b){
+    b.dataset.when=b.querySelector('.when').textContent;
+    b.addEventListener('click',function(){
+      var on=!b.classList.contains('done');
+      b.classList.toggle('done',on);b.setAttribute('aria-pressed',on);
+      b.querySelector('.when').textContent=on?'Done':b.dataset.when==='Done'?'This month':b.dataset.when;
+      if(on){b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');}
+      animate();
+    });
+  });
+  paint(target());shown=target();
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15});
+    document.querySelectorAll('.reveal').forEach(function(el,i){el.style.transitionDelay=((i%3)*60)+'ms';io.observe(el);});
+    document.documentElement.classList.add('js');
+  }
+})();
+</script>
 </body>
 </html>

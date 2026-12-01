@@ -15,99 +15,171 @@
 <meta property="og:image" content="https://hemliapp.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Hemli home screen: Hemli remembers so you don't have to."><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style-v2.css?v=8">
+<link rel="stylesheet" href="home.css?v=1">
+<script>(function(){var d=document.documentElement;d.classList.add('js');try{if(!sessionStorage.getItem('hemliIntro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('intro')}catch(e){}})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Hemli","operatingSystem":"iOS","applicationCategory":"LifestyleApplication","description":"Home and car maintenance reminders with ready-made checklists.","url":"https://hemliapp.com/","downloadUrl":"https://apps.apple.com/app/id6835571763","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 </head>
-<body>
-<main class="wide">
-<nav><a href="index.html"><svg class="mark draw" viewBox="0 0 512 512" width="34" height="34" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M97 235 241 105 313 168"/><path pathLength="1" d="M145 240V380q0 20 20 20H340q20 0 20-20V215l56 48"/><path class="ck" pathLength="1" d="M188 252 240 320 403 104"/></g></svg>Hemli</a><a href="gear.html">Supplies</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a class="dl" href="https://apps.apple.com/app/apple-store/id6835571763?pt=129813299&amp;ct=website&amp;mt=8">Download</a></nav>
+<body class="home-page">
+<div id="intro" aria-hidden="true">
+  <div class="intro-in">
+    <svg class="intro-mark" viewBox="0 0 512 512"><g fill="none" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M97 235 241 105 313 168"/><path pathLength="1" d="M145 240V380q0 20 20 20H340q20 0 20-20V215l56 48"/><path class="ck" pathLength="1" d="M188 252 240 320 403 104"/></g></svg>
+    <p class="intro-word">Hemli</p>
+  </div>
+</div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top"><nav><a href="index.html"><svg class="mark draw" viewBox="0 0 512 512" width="34" height="34" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M97 235 241 105 313 168"/><path pathLength="1" d="M145 240V380q0 20 20 20H340q20 0 20-20V215l56 48"/><path class="ck" pathLength="1" d="M188 252 240 320 403 104"/></g></svg>Hemli</a><a href="gear.html">Supplies</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a class="dl" href="https://apps.apple.com/app/apple-store/id6835571763?pt=129813299&amp;ct=website&amp;mt=8">Download</a></nav></header>
 
-<section class="hero">
-  <div>
-    <span class="eyebrow">Now on the App Store</span>
-    <h1>Hemli<br><em>remembers</em> so you don't have to.</h1>
-    <p class="lead">Never forget the air filter, the smoke alarm test or the oil change again. Hemli keeps the home and car chores people always miss on one clean list.</p>
+<main id="main" class="home">
+<section class="hero wrap" id="hero">
+  <div class="hero-copy">
+    <span class="eyebrow up" style="--d:0ms">Now on the App Store</span>
+    <h1 class="big"><span class="w"><span style="--d:100ms">Hemli</span></span><br><em><span class="w"><span style="--d:170ms">remembers</span></span></em> <span class="w"><span style="--d:240ms">so</span></span> <span class="w"><span style="--d:310ms">you</span></span> <span class="w"><span style="--d:380ms">don't</span></span> <span class="w"><span style="--d:450ms">have</span></span> <span class="w"><span style="--d:520ms">to.</span></span></h1>
+    <p class="lead up" style="--d:650ms">Never forget the air filter, the smoke alarm test or the oil change again. Hemli keeps the home and car chores people always miss on one clean list.</p>
+    <div class="up" style="--d:780ms"><a class="badge" href="https://apps.apple.com/app/apple-store/id6835571763?pt=129813299&amp;ct=website&amp;mt=8"><img src="app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a></div>
+    <p class="sub up" style="--d:860ms">Free for iPhone. No account needed.</p>
+  </div>
+
+  <div class="stage" id="stage">
+    <div class="scene" aria-hidden="true">
+      <div class="sky"></div>
+      <div class="sun l1"></div>
+      <div class="stars l1"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="cloud c1 l2"></div><div class="cloud c2 l2"></div>
+      <svg class="hills l3" viewBox="0 0 600 220" preserveAspectRatio="none"><path class="h1" d="M0 120 C120 60 220 70 320 110 S520 90 600 70 V220 H0Z"/><path class="h2" d="M0 165 C140 120 260 150 380 140 S540 110 600 130 V220 H0Z"/></svg>
+      <svg class="house l3" viewBox="0 0 120 100"><path class="roof" d="M10 50 60 12 110 50"/><rect class="body" x="22" y="46" width="76" height="48" rx="4"/><rect class="door" x="52" y="64" width="16" height="30" rx="3"/><rect class="win" x="30" y="56" width="14" height="14" rx="2"/><rect class="win" x="76" y="56" width="14" height="14" rx="2"/><rect class="chim" x="80" y="18" width="10" height="20"/></svg>
+      <div class="smoke l3"><i></i><i></i><i></i></div>
+      <svg class="tree t1 l3" viewBox="0 0 40 70"><rect x="17" y="45" width="6" height="25" rx="2"/><circle cx="20" cy="30" r="18"/></svg>
+      <svg class="tree t2 l3" viewBox="0 0 40 70"><rect x="17" y="45" width="6" height="25" rx="2"/><circle cx="20" cy="30" r="18"/></svg>
+    </div>
+
+    <div class="device-wrap l4">
+      <div class="device" id="demo">
+        <div class="island"></div>
+        <div class="status"><b>9:41</b><span></span></div>
+        <p class="hi">Good morning</p>
+        <p class="ttl">Your home</p>
+        <div class="ring"><div class="dial" id="dial"><i id="pct">78%</i></div><p><b>Home health</b><span id="msg">A few things need you this week.</span></p></div>
+        <p class="lbl">Coming up <em class="try">Tap to try</em></p>
+        <button type="button" class="task late" aria-pressed="false"><span class="box"></span>Change the HVAC air filter<span class="when">Today</span></button>
+        <button type="button" class="task" aria-pressed="false"><span class="box"></span>Test smoke and CO alarms<span class="when">5 min</span></button>
+        <button type="button" class="task" aria-pressed="false"><span class="box"></span>Clean the gutters<span class="when">This weekend</span></button>
+        <button type="button" class="task done" aria-pressed="true"><span class="box"></span>Get an oil change<span class="when">Done</span></button>
+      </div>
+      <div class="ground"></div>
+    </div>
+
+    <div class="chip chip-a l5" aria-hidden="true"><span class="dot blue"></span><span><b>Freeze tonight</b>Drip the faucets</span></div>
+    <div class="chip chip-b l5" aria-hidden="true"><span class="dot gold"></span><span><b>Oil change</b>Due next week</span></div>
+    <div class="burst" id="burst" aria-hidden="true"></div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="row"><span>Air filter</span><span>Smoke alarms</span><span>Gutters</span><span>Oil change</span><span>Dryer vent</span><span>Water heater</span><span>Tire pressure</span><span>Faucet covers</span><span>Fridge coils</span><span>Registration</span><span>Air filter</span><span>Smoke alarms</span><span>Gutters</span><span>Oil change</span><span>Dryer vent</span><span>Water heater</span><span>Tire pressure</span><span>Faucet covers</span><span>Fridge coils</span><span>Registration</span></div>
+</div>
+
+<section class="ch ch-cream" data-ch>
+  <div class="wrap ch-grid">
+    <div class="ch-text reveal">
+      <p class="num"><span>01</span><i></i>The idea</p>
+      <h2 class="ch-h">The stuff nobody tells you about.</h2>
+      <p>Owning a home comes with a long list of small jobs that are easy to forget until something breaks. Hemli tells you what's due, when it's due, and keeps a record of what you've done.</p>
+    </div>
+    <ol class="stack reveal" aria-label="Examples of what Hemli reminds you about">
+      <li style="--i:0"><span class="box"></span>Flush the water heater<em>Every year</em></li>
+      <li style="--i:1"><span class="box"></span>Clean the dryer vent<em>Every year</em></li>
+      <li style="--i:2"><span class="box"></span>Vacuum the fridge coils<em>Every 6 months</em></li>
+      <li style="--i:3"><span class="box"></span>Test smoke and CO alarms<em>Every month</em></li>
+    </ol>
+  </div>
+</section>
+
+<section class="ch ch-night" data-ch id="freeze">
+  <div class="snow" aria-hidden="true"></div>
+  <div class="wrap ch-grid">
+    <div class="ch-text reveal">
+      <p class="num"><span>02</span><i></i>New &amp; free</p>
+      <h2 class="ch-h">Freeze alerts, before the pipes find out.</h2>
+      <p>When a freeze is in your forecast, Hemli tells you the day before what to do: drip a faucet, open the sink cabinets, unhook the hoses.</p>
+    </div>
+    <div class="lock reveal" aria-hidden="true">
+      <p class="lock-time">7:30</p>
+      <div class="note"><img src="logo.png" alt="" width="34" height="34"><div><p class="note-top"><b>Hemli</b><span>now</span></p><p><b>Freeze expected tomorrow night</b></p><p>Drip a faucet, open the sink cabinets and unhook the hoses.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="ch ch-sage" data-ch>
+  <div class="wrap ch-grid">
+    <div class="ch-text reveal">
+      <p class="num"><span>03</span><i></i>Home and car</p>
+      <h2 class="ch-h">Your car gets a list too.</h2>
+      <p>Filters and alarms to oil changes and registration, all in one app. Log the date, add a note like tire pressure, and look back later.</p>
+    </div>
+    <div class="road reveal" aria-hidden="true">
+      <div class="car-card">
+        <p class="cc-t">Car</p>
+        <div class="bar"><i></i></div>
+        <p class="cc-row"><span>Oil change</span><em>Logged</em></p>
+        <p class="cc-row"><span>Tire pressure</span><em>Monthly</em></p>
+        <p class="cc-row"><span>Registration</span><em>Yearly</em></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ch ch-forest" data-ch>
+  <div class="wrap ch-grid">
+    <div class="ch-text reveal">
+      <p class="num"><span>04</span><i></i>Private by design</p>
+      <h2 class="ch-h">Your home stays yours.</h2>
+      <p>Your information stays on your device. No account, no login, no tracking.</p>
+    </div>
+    <svg class="shield reveal" viewBox="0 0 200 220" aria-hidden="true"><path pathLength="1" class="s1" d="M100 12 180 42V110C180 160 145 195 100 208 55 195 20 160 20 110V42Z"/><path pathLength="1" class="s2" d="M62 112 90 140 142 82"/></svg>
+  </div>
+</section>
+
+<section class="wrap feats">
+  <h2 class="sec-h reveal">Everything in one calm place.</h2>
+  <div class="grid">
+    <div class="card reveal"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></svg><h3>Ready-made checklists</h3><p>Start with lists written for real homes and cars, then add only what fits your life.</p></div>
+    <div class="card reveal"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg><h3>Reminders that find you</h3><p>Get a nudge when a task is due, so nothing slips. Set how often it repeats.</p></div>
+    <div class="card reveal"><svg viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg><h3>A clean calendar</h3><p>See everything on your list at a glance, laid out by date.</p></div>
+    <div class="card reveal"><svg viewBox="0 0 24 24"><path d="M12 7v5l3 2M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg><h3>History you can trust</h3><p>Log when you last did a task, add notes like filter size or tire pressure, and look back later.</p></div>
+    <div class="card reveal"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10"/></svg><h3>Home and car</h3><p>Filters and alarms to oil changes and registration, all in one app.</p></div>
+    <div class="card reveal"><svg viewBox="0 0 24 24"><path d="M6 11V8a6 6 0 0 1 12 0v3M5 11h14v10H5z"/></svg><h3>Private by design</h3><p>Your information stays on your device. No account, no login, no tracking.</p></div>
+  </div>
+
+  <h2 class="sec-h reveal">Checklists inside</h2>
+  <ul class="lists reveal">
+    <li>New Homeowner: First Month</li>
+    <li>Kitchen &amp; Laundry Care</li>
+    <li>Spring Home Checklist</li>
+    <li>Fall Home Checklist</li>
+    <li>Home Safety Essentials</li>
+    <li>Car Maintenance</li>
+  </ul>
+
+  <h2 class="sec-h reveal">Free to start</h2>
+  <div class="two">
+    <div class="card plan reveal"><h3>Hemli</h3><p class="price">Free</p><p>Includes the New Homeowner and Home Safety Essentials checklists, plus room to add your own tasks.</p></div>
+    <div class="card plan plus reveal"><h3>Hemli Plus</h3><p class="price">$24.99 / year</p><p>Unlocks every checklist and everything else in the app. Try it free for 14 days, or pay $3.99 / month.</p></div>
+  </div>
+  <p class="fine">Subscriptions renew automatically unless cancelled at least 24 hours before the end of the period. Manage or cancel anytime in your Apple ID settings.</p>
+</section>
+
+<section class="finale" id="finale">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap fin-in reveal">
+    <svg class="fin-mark" viewBox="0 0 512 512" aria-hidden="true"><g fill="none" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M97 235 241 105 313 168"/><path pathLength="1" d="M145 240V380q0 20 20 20H340q20 0 20-20V215l56 48"/><path class="ck" pathLength="1" d="M188 252 240 320 403 104"/></g></svg>
+    <h2>Get Hemli today.</h2>
+    <p>It takes a minute to set up, and it keeps working in the background.</p>
     <a class="badge" href="https://apps.apple.com/app/apple-store/id6835571763?pt=129813299&amp;ct=website&amp;mt=8"><img src="app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>
-    <p class="sub">Free for iPhone. No account needed.</p>
-  </div>
-
-  <div class="phone" id="demo">
-    <p class="hi">Good morning</p>
-    <p class="ttl">Your home</p>
-    <div class="ring"><div class="dial" id="dial"><i id="pct">78%</i></div><p><b>Home health</b><span id="msg">A few things need you this week.</span></p></div>
-    <p class="lbl">Coming up <em class="try">Tap to try</em></p>
-    <button type="button" class="task late" aria-pressed="false"><span class="box"></span>Change the HVAC air filter<span class="when">Today</span></button>
-    <button type="button" class="task" aria-pressed="false"><span class="box"></span>Test smoke and CO alarms<span class="when">5 min</span></button>
-    <button type="button" class="task" aria-pressed="false"><span class="box"></span>Clean the gutters<span class="when">This weekend</span></button>
-    <button type="button" class="task done" aria-pressed="true"><span class="box"></span>Get an oil change<span class="when">Done</span></button>
   </div>
 </section>
-
-<div class="band">
-  <h2>The stuff nobody tells you about.</h2>
-  <p>Owning a home comes with a long list of small jobs that are easy to forget until something breaks. Hemli tells you what's due, when it's due, and keeps a record of what you've done.</p>
-</div>
-
-<div class="freeze reveal"><span class="tag">New &amp; free</span><div><h3>Freeze alerts</h3><p>When a freeze is in your forecast, Hemli tells you the day before what to do: drip a faucet, open the sink cabinets, unhook the hoses.</p></div></div>
-
-<section class="grid">
-  <div class="card reveal"><h3>Ready-made checklists</h3><p>Start with lists written for real homes and cars, then add only what fits your life.</p></div>
-  <div class="card reveal"><h3>Reminders that find you</h3><p>Get a nudge when a task is due, so nothing slips. Set how often it repeats.</p></div>
-  <div class="card reveal"><h3>A clean calendar</h3><p>See everything on your list at a glance, laid out by date.</p></div>
-  <div class="card reveal"><h3>History you can trust</h3><p>Log when you last did a task, add notes like filter size or tire pressure, and look back later.</p></div>
-  <div class="card reveal"><h3>Home and car</h3><p>Filters and alarms to oil changes and registration, all in one app.</p></div>
-  <div class="card reveal"><h3>Private by design</h3><p>Your information stays on your device. No account, no login, no tracking.</p></div>
-</section>
-
-<h2>Checklists inside</h2>
-<ul class="lists">
-  <li>New Homeowner: First Month</li>
-  <li>Kitchen &amp; Laundry Care</li>
-  <li>Spring Home Checklist</li>
-  <li>Fall Home Checklist</li>
-  <li>Home Safety Essentials</li>
-  <li>Car Maintenance</li>
-</ul>
-
-<h2 style="margin-top:40px">Free to start</h2>
-<div class="two">
-  <div class="card"><h3 style="font-family:Georgia,serif;margin:0">Hemli</h3><p class="price">Free</p><p style="margin:0;color:var(--muted);font-size:.95rem">Includes the New Homeowner and Home Safety Essentials checklists, plus room to add your own tasks.</p></div>
-  <div class="card"><h3 style="font-family:Georgia,serif;margin:0">Hemli Plus</h3><p class="price">$24.99 / year</p><p style="margin:0;color:var(--muted);font-size:.95rem">Unlocks every checklist and everything else in the app. Try it free for 14 days, or pay $3.99 / month.</p></div>
-</div>
-<p class="fine">Subscriptions renew automatically unless cancelled at least 24 hours before the end of the period. Manage or cancel anytime in your Apple ID settings.</p>
-
-<section class="final">
-  <h2>Get Hemli today.</h2>
-  <p class="lead">It takes a minute to set up, and it keeps working in the background.</p>
-  <a class="btn" href="https://apps.apple.com/app/apple-store/id6835571763?pt=129813299&amp;ct=website&amp;mt=8">Get Hemli on the App Store</a>
-</section>
-
-<footer>&copy; 2026 Justin Bunker &middot; <a href="support.html">Support</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a> &middot; <a href="gear.html">Supplies</a> &middot; <a href="mailto:hemli.support@gmail.com">hemli.support@gmail.com</a><br>Apple and App Store are trademarks of Apple Inc.</footer>
 </main>
-<script>
-(function(){
-  var demo=document.getElementById('demo'); if(!demo) return;
-  var tasks=demo.querySelectorAll('.task'), dial=document.getElementById('dial'), pct=document.getElementById('pct');
-  var shown=78;
-  function target(){var d=demo.querySelectorAll('.task.done').length;return Math.min(100,70+d*8+(d===tasks.length?-2:0));}
-  function paint(v){pct.textContent=v+'%';var m=document.getElementById('msg');if(m)m.textContent=v>=98?'All caught up. Nice work.':'A few things need you this week.';dial.style.background='conic-gradient(#EEAC28 0 '+v+'%,rgba(255,255,255,.22) 0)';}
-  function animate(){var t=target();var step=function(){if(shown===t)return;shown+=shown<t?1:-1;paint(shown);requestAnimationFrame(step);};step();}
-  tasks.forEach(function(b){
-    b.dataset.when=b.querySelector('.when').textContent;
-    b.addEventListener('click',function(){
-      var on=!b.classList.contains('done');
-      b.classList.toggle('done',on);b.setAttribute('aria-pressed',on);
-      b.querySelector('.when').textContent=on?'Done':b.dataset.when==='Done'?'This month':b.dataset.when;
-      if(on){b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');}
-      animate();
-    });
-  });
-  paint(target());shown=target();
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15});
-    document.querySelectorAll('.reveal').forEach(function(el,i){el.style.transitionDelay=((i%3)*60)+'ms';io.observe(el);});
-    document.documentElement.classList.add('js');
-  }
-})();
-</script>
+
+<footer class="wrap">&copy; 2026 Justin Bunker &middot; <a href="support.html">Support</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a> &middot; <a href="gear.html">Supplies</a> &middot; <a href="mailto:hemli.support@gmail.com">hemli.support@gmail.com</a><br>Apple and App Store are trademarks of Apple Inc.</footer>
+<script src="home.js?v=1" defer></script>
 </body>
 </html>

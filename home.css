@@ -245,3 +245,35 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
   .snow{display:none}
   .c1{left:12%}.c2{left:58%}
 }
+
+/* v2: slimmer, taller phone with real iPhone proportions (about 19.5:9) and thin bezels */
+.device-wrap{width:268px;margin:-296px 0 0 -134px}
+.device{display:flex;flex-direction:column;aspect-ratio:9/19.5;border:5px solid #121a16;border-radius:46px;padding:44px 14px 0;overflow:hidden;box-shadow:0 0 0 1.5px #3a4a42,0 0 0 3px #0c120f,0 46px 80px -34px rgba(11,61,42,.6),0 20px 30px -22px rgba(0,0,0,.35)}
+.island{top:11px;width:78px;height:23px;margin-left:-39px}
+.status{top:13px;left:24px;right:22px;font-size:.66rem}
+.status span{width:20px;height:9px}
+.device .hi{font-size:.72rem}
+.device .ttl{font-size:1.35rem;margin-bottom:10px}
+.device .ring{padding:10px 12px;gap:10px;border-radius:16px;margin-bottom:12px}
+.device .ring .dial{width:46px;height:46px}.device .ring .dial i{width:34px;height:34px;font-size:.72rem}
+.device .ring p{font-size:.76rem}.device .ring p b{font-size:.85rem}
+.device .lbl{margin-bottom:4px}
+.device .task{font-size:.78rem;padding:9px 0;gap:9px;line-height:1.3}
+.device .task .box{width:19px;height:19px;border-radius:6px}
+.device .task.done .box:after{left:5px;top:1px;width:5px;height:9px}
+.device .task .when{font-size:.68rem}
+.tabbar{margin:auto -14px 0;display:flex;justify-content:space-around;padding:10px 18px 22px;border-top:1px solid var(--line);background:color-mix(in srgb,var(--card) 92%,var(--line))}
+.tabbar i{width:18px;height:18px;border-radius:5px;border:2px solid var(--muted);opacity:.45}
+.tabbar i.on{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 25%,transparent);opacity:1}
+.homebar{position:absolute;left:50%;bottom:7px;width:96px;height:4px;margin-left:-48px;border-radius:4px;background:var(--fg);opacity:.75}
+.ground{left:18%;right:18%}
+@media (max-width:560px){
+  .device-wrap{width:238px;margin:-262px 0 0 -119px}
+  .device{border-width:4px;border-radius:40px;padding:40px 11px 0}
+  .device .ttl{font-size:1.2rem}
+  .device .ring p{font-size:.7rem}.device .ring p b{font-size:.8rem}
+  .device .task{font-size:.72rem;padding:7px 0}
+  .tabbar{margin:auto -11px 0;padding:8px 14px 20px}
+}
+.chip{z-index:3}
+@media (max-width:560px){.chip-a{left:0;top:auto;bottom:2%}.chip-b{right:0;bottom:2%}}

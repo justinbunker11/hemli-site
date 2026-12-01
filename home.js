@@ -21,8 +21,9 @@
   if(demo){
     var tasks=demo.querySelectorAll('.task'),dial=document.getElementById('dial'),pct=document.getElementById('pct'),msg=document.getElementById('msg'),burst=document.getElementById('burst');
     var shown=0,celebrated=false;
-    var target=function(){var d=demo.querySelectorAll('.task.done').length;return Math.min(100,70+d*8+(d===tasks.length?-2:0));};
-    var paint=function(v){pct.textContent=v+'%';msg.textContent=v>=98?'All caught up. Nice work.':'A few things need you this week.';dial.style.background='conic-gradient(#EEAC28 0 '+v+'%,rgba(255,255,255,.22) 0)';};
+    var live=function(){return Array.prototype.filter.call(tasks,function(t){return t.offsetParent!==null;});};
+    var target=function(){var v=live(),d=v.filter(function(t){return t.classList.contains('done');}).length;return d===v.length?100:Math.round(Math.min(96,70+d*(28/v.length)));};
+    var paint=function(v){v=Math.round(v);pct.textContent=v+'%';msg.textContent=v>=98?'All caught up. Nice work.':'A few things need you this week.';dial.style.background='conic-gradient(#EEAC28 0 '+v+'%,rgba(255,255,255,.22) 0)';};
     var animate=function(){var t=target();(function step(){if(shown===t){if(t>=98&&!celebrated){celebrated=true;confetti();}if(t<98)celebrated=false;return;}shown+=shown<t?1:-1;paint(shown);requestAnimationFrame(step);})();};
     var confetti=function(){
       if(still||!burst)return;

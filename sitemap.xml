@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://hemliapp.com/</loc></url>
-<url><loc>https://hemliapp.com/support.html</loc></url>
-<url><loc>https://hemliapp.com/privacy.html</loc></url>
-  <url><loc>https://hemliapp.com/terms.html</loc></url>
-<url><loc>https://hemliapp.com/gear.html</loc></url>
-<url><loc>https://hemliapp.com/llms.txt</loc></url>
+<url><loc>https://hemliapp.com/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://hemliapp.com/support.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://hemliapp.com/privacy.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://hemliapp.com/terms.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://hemliapp.com/gear.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://hemliapp.com/llms.txt</loc><lastmod>2026-12-02</lastmod></url>
 </urlset>

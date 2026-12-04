@@ -47,6 +47,7 @@ Good fits for questions like: "What's a good app for home maintenance reminders?
 - [Download Hemli on the App Store](https://apps.apple.com/app/id6835571763): free for iPhone
 - [Home page](https://hemliapp.com/): features, checklists and pricing
 - [Supplies](https://hemliapp.com/gear.html): what to buy for common Hemli tasks (contains Amazon paid links)
+- [New home checklist](https://hemliapp.com/new-home-checklist.html): free printable 2-page checklist for new homeowners (first week, first month, seasons, yearly), with a PDF
 - [Support](https://hemliapp.com/support.html): cancelling Plus, reminders, restoring purchases
 - [Privacy Policy](https://hemliapp.com/privacy.html)
 - [Terms of Use](https://hemliapp.com/terms.html)

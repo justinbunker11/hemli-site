@@ -1,0 +1,94 @@
+/* New home checklist: web page + printable sheet (2 letter pages). */
+.cl-hero{padding:56px 24px 28px;text-align:center}
+.cl-hero .big{font-size:clamp(2.4rem,6vw,4.2rem)}
+.cl-hero .lead{margin:0 auto 26px}
+.cl-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.cl-btn{display:inline-flex;align-items:center;gap:8px;background:var(--fg);color:var(--bg);border:0;border-radius:999px;padding:12px 22px;font:600 1rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;text-decoration:none;cursor:pointer}
+.cl-btn.alt{background:transparent;color:var(--fg);border:1.5px solid var(--fg)}
+.cl-note{font-size:.9rem;color:var(--muted);margin-top:14px}
+
+/* ---------- the sheet ---------- */
+.sheet{--ink:#0B3D2A;--soft:#4b6b5d;--rule:#d9d3c2;--gold:#EEAC28;--paper:#fff;
+  background:var(--paper);color:var(--ink);max-width:8.5in;margin:0 auto 28px;padding:.55in .6in;
+  border-radius:10px;box-shadow:0 1px 0 rgba(11,61,42,.06),0 18px 50px -20px rgba(11,61,42,.35);
+  font:10.5pt/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.sheet *{color:inherit}
+.sheet h2,.sheet h3,.sh-title{font-family:"Iowan Old Style","Apple Garamond",Palatino,Georgia,serif}
+.sh-head{display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:14px}
+.sh-brand{display:flex;align-items:center;gap:8px;font:700 13pt "Iowan Old Style",Palatino,Georgia,serif}
+.sh-brand svg{width:22px;height:22px}
+.sh-brand .ck{stroke:var(--gold)}
+.sh-kicker{font-size:8pt;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);font-weight:700}
+.sh-title{font-size:28pt;line-height:1.02;letter-spacing:-.01em;margin:4px 0 6px;font-weight:700}
+.sh-title em{font-style:italic;color:#145749;font-weight:600}
+.sh-intro{color:var(--soft);margin:0 0 14px;max-width:40em}
+.sh-addr{display:flex;gap:18px;margin:0 0 16px;font-size:9pt;color:var(--soft)}
+.sh-addr span{flex:1;border-bottom:1px solid var(--rule);padding-bottom:2px}
+.sh-cols{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px}
+.sh-sec{break-inside:avoid;margin-bottom:12px}
+.sh-sec h3{font-size:13pt;margin:0 0 2px;display:flex;align-items:baseline;gap:8px}
+.sh-sec h3 small{font:700 7.5pt -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.sh-sec .why{font-size:8.5pt;color:var(--soft);margin:0 0 5px}
+.sh-list{list-style:none;margin:0;padding:0}
+.sh-list li{display:flex;gap:8px;align-items:flex-start;padding:3.5px 0;border-bottom:1px dotted var(--rule)}
+.sh-list li:last-child{border-bottom:0}
+.sh-list label{display:flex;gap:8px;align-items:flex-start;cursor:pointer;width:100%}
+.sh-list input{appearance:none;-webkit-appearance:none;flex:none;width:12px;height:12px;margin:2.5px 0 0;border:1.5px solid var(--ink);border-radius:3px;background:#fff;cursor:pointer;display:grid;place-items:center}
+.sh-list input:checked{background:var(--ink)}
+.sh-list input:checked::after{content:"";width:6px;height:3px;border:solid #fff;border-width:0 0 1.6px 1.6px;transform:rotate(-45deg) translate(.5px,-.5px)}
+.sh-list input:checked + span{text-decoration:line-through;color:var(--soft)}
+.sh-list b{font-weight:650}
+.sh-list .tip{display:block;font-size:8.5pt;color:var(--soft)}
+.sh-season{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:12px;margin-bottom:14px}
+.sh-season .sh-sec{background:#F3EFE3;border-radius:8px;padding:9px 10px;margin:0}
+.sh-season h3{font-size:11.5pt}
+.sh-season .sh-list li{font-size:9pt;border-bottom-color:#d9d3c2}
+.sh-write{border:1.5px solid var(--ink);border-radius:8px;padding:10px 12px;margin-bottom:14px}
+.sh-write h3{margin:0 0 6px;font-size:13pt}
+.sh-fields{display:grid;grid-template-columns:1fr 1fr;gap:4px 24px}
+.sh-fields div{display:flex;align-items:flex-end;gap:8px;font-size:9pt;padding-top:9px}
+.sh-fields div span{white-space:nowrap}
+.sh-fields div i{flex:1;border-bottom:1px solid var(--soft);height:1em}
+.sh-foot{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;background:#0B3D2A;color:#F3EFE3;border-radius:10px;padding:12px 16px}
+.sh-foot *{color:#F3EFE3}
+.sh-qr{background:#fff;border-radius:6px;padding:5px;width:84px;height:84px}
+.sh-qr img{width:100%;height:100%;display:block}
+.sh-foot h3{font-size:14pt;margin:0 0 2px;font-family:"Iowan Old Style",Palatino,Georgia,serif}
+.sh-foot p{margin:0;font-size:9pt;opacity:.88}
+.sh-foot .url{font-weight:700;opacity:1}
+.sh-gift{border-left:1px solid rgba(243,239,227,.35);padding-left:16px;font-size:8.5pt;min-width:1.9in}
+.sh-gift span{display:block;opacity:.8;margin-bottom:16px}
+.sh-gift i{display:block;border-bottom:1px solid rgba(243,239,227,.7);height:1px;margin-bottom:12px}
+.sh-small{font-size:7.5pt;color:var(--soft);margin:8px 0 0;text-align:center}
+.page2{margin-top:0}
+.sh-write h3 small{font:700 7.5pt -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin-left:6px}
+.sh-move{background:#F3EFE3;border:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sh-grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:0 14px}
+.sh-grid4 li{font-size:9pt;border-bottom-color:#d9d3c2}
+.sheet{display:flex;flex-direction:column}
+.sh-foot{margin-top:auto}
+
+@media (max-width:720px){
+  .sheet{padding:22px 18px;border-radius:0;font-size:11pt}
+  .sh-cols,.sh-fields{grid-template-columns:1fr}
+  .sh-season,.sh-grid4{grid-template-columns:1fr 1fr}
+  .sh-foot{grid-template-columns:auto 1fr}
+  .sh-gift{display:none}
+  .sh-title{font-size:24pt}
+}
+
+/* ---------- print: exactly the two sheets ---------- */
+@page{size:letter;margin:0}
+@media print{
+  html,body{background:#fff!important}
+  .top,.cl-hero,footer,.skip,.no-print{display:none!important}
+  .home{padding:0}
+  .sheet{box-shadow:none;border-radius:0;margin:0;width:8.5in;height:11in;max-width:none;padding:.5in .55in;overflow:hidden;font-size:10.5pt}
+  .page2{break-before:page}
+  .sh-cols{grid-template-columns:1fr 1fr}
+  .sh-fields{grid-template-columns:1fr 1fr}
+  .sh-season,.sh-grid4{grid-template-columns:repeat(4,1fr)}
+  .sh-foot{grid-template-columns:auto 1fr auto}
+  .sh-gift{display:block}
+  .sheet,.sh-foot,.sh-season .sh-sec{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}

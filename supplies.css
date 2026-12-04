@@ -87,3 +87,13 @@
   .prod.pop-in{animation:none}
 }
 nav a[aria-current=page]{font-weight:700;text-decoration-thickness:2px}
+
+/* new home checklist teaser (home page) */
+.cl-tease{grid-template-columns:1fr 1fr}
+.cl-pages{position:relative;display:block;height:320px}
+.cl-pages img{position:absolute;top:10px;width:220px;height:auto;border-radius:8px;box-shadow:0 22px 40px -18px rgba(11,61,42,.55);transition:transform .6s var(--ease)}
+.cl-pages img:first-child{left:50%;transform:translateX(-10%) rotate(6deg)}
+.cl-pages img:last-child{left:50%;transform:translateX(-80%) rotate(-4deg)}
+.cl-pages:hover img:first-child{transform:translateX(0) rotate(9deg) translateY(-6px)}
+.cl-pages:hover img:last-child{transform:translateX(-90%) rotate(-6deg) translateY(-10px)}
+@media (max-width:760px){.cl-tease{grid-template-columns:1fr}.cl-pages{height:260px}.cl-pages img{width:170px}}

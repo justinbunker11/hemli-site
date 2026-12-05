@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>For agents, inspectors and lenders | Hemli</title>
+<meta name="description" content="A free welcome-home card and checklist you can hand to buyers. Hemli is a free iPhone app that reminds new homeowners what is due and when.">
+<meta property="og:title" content="A free closing card for your buyers">
+<meta property="og:description" content="Print a welcome-home card with a QR code, plus a two-page new home checklist.">
+<meta property="og:image" content="https://hemliapp.com/og-image.png">
+<link rel="canonical" href="https://hemliapp.com/for-agents.html"><link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style-v2.css?v=8"><link rel="stylesheet" href="home.css?v=2"><link rel="stylesheet" href="checklist.css?v=1">
+<script>document.documentElement.classList.add('js');</script>
+</head><body class="home-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top"><nav><a href="index.html"><svg class="mark draw" viewBox="0 0 512 512" width="34" height="34" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M97 235 241 105 313 168"/><path pathLength="1" d="M145 240V380q0 20 20 20H340q20 0 20-20V215l56 48"/><path class="ck" pathLength="1" d="M188 252 240 320 403 104"/></g></svg>Hemli</a><a href="new-home-checklist.html" aria-current="page">Checklist</a><a href="gear.html">Supplies</a><a href="support.html">Support</a><a class="dl" href="https://apps.apple.com/app/apple-store/id6835571763?pt=129813299&amp;ct=checklist_web&amp;mt=8">Download</a></nav></header>
+<main id="main" class="home">
+<section class="cl-hero">
+  <h1 class="big">A closing gift buyers keep.</h1>
+  <p class="lead">Print a welcome-home card with your name on it and hand it over at closing. It has a starter checklist and a QR code for Hemli, a free iPhone app that reminds new homeowners when each job is due.</p>
+  <div class="cl-actions">
+    <a class="cl-btn" href="welcome-card.pdf" download>Download the card (PDF)</a>
+    <a class="cl-btn alt" href="new-home-checklist.pdf" download>New home checklist (PDF)</a>
+  </div>
+  <p class="cl-note">Print as many as you like. The card is 6 x 4 inches with a line to write your name on the front.</p>
+</section>
+<section class="wrap how">
+  <div style="display:flex;gap:18px;flex-wrap:wrap;margin:8px 0 28px">
+    <img src="media/welcome-card-front.png" alt="Front of the welcome home card" width="450" height="306" style="max-width:100%;height:auto;border:1px solid #d9d3c2;border-radius:10px">
+    <img src="media/welcome-card-back.png" alt="Back of the card with a checklist and QR code" width="450" height="306" style="max-width:100%;height:auto;border:1px solid #d9d3c2;border-radius:10px">
+  </div>
+  <h2 class="sec-h">Why it works as a gift</h2>
+  <p>A house comes with a list of small jobs nobody hands over: the air filter, the smoke alarms, the dryer vent, the water shutoff. Hemli puts them on one list and reminds your buyer when each is due, so your name stays in their kitchen and the first year goes better.</p>
+  <h2 class="sec-h">What your buyer gets</h2>
+  <p>Free to start, no account, and their information stays on their phone. Hemli Plus adds every checklist for $24.99 a year. If you would like to give your clients three free months of Plus, email me and I will send codes.</p>
+  <h2 class="sec-h">Want your name printed on it?</h2>
+  <p>Send me your name and brokerage, or your inspection company, and I will make a card with it on the front and a QR code that tells me how many installs your cards bring in. I'm Justin, I make Hemli myself: <a href="mailto:hemli.support@gmail.com">hemli.support@gmail.com</a>.</p>
+</section>
+</main>
+<footer class="wrap">&copy; 2026 Justin Bunker &middot; <a href="support.html">Support</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a></footer>
+<script>
+(function(){
+  var KEY='hemli-checklist-v1',saved={};
+  try{saved=JSON.parse(localStorage.getItem(KEY))||{};}catch(e){}
+  document.querySelectorAll('.sh-list li').forEach(function(li,i){
+    var id='c'+i,label=document.createElement('label'),box=document.createElement('input'),txt=document.createElement('span');
+    box.type='checkbox';box.checked=!!saved[id];
+    while(li.firstChild)txt.appendChild(li.firstChild);
+    label.appendChild(box);label.appendChild(txt);li.appendChild(label);
+    box.addEventListener('change',function(){saved[id]=box.checked;try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(e){}});
+  });
+})();
+</script>
+</body></html>

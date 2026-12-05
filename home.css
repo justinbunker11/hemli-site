@@ -34,7 +34,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 /* ---------- hero ---------- */
 .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:center;min-height:min(86vh,820px);padding-top:24px;padding-bottom:40px}
 .big{font-family:var(--serif);font-size:clamp(2.9rem,6.6vw,5.6rem);line-height:.98;letter-spacing:-.025em;margin:0 0 22px;font-weight:700}
-.big em{font-style:italic;color:var(--accent);font-weight:600}
+.big em{font-style:normal;color:inherit;font-weight:inherit}
 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
 .w>span{display:inline-block}
 .js .w>span{transform:translateY(105%);transition:transform 1s var(--ease) var(--d,0ms)}
@@ -287,3 +287,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 .qa summary:after{content:"+";font-family:-apple-system,sans-serif;font-weight:400;font-size:1.5rem;line-height:1;color:var(--accent);transition:transform .3s var(--ease)}
 .qa[open] summary:after{transform:rotate(45deg)}
 .qa p{margin:0 0 18px;color:var(--muted);max-width:44em}
+
+.how{max-width:640px}.how p{margin:0 0 14px;line-height:1.6}
+.made{max-width:640px;margin:56px 0 0}.made h2{font-family:var(--serif);font-size:1.5rem;margin:0 0 8px}.made p{margin:0;line-height:1.6}

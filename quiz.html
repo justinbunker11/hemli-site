@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How overdue is your house? A 1-minute quiz | Hemli</title>
+<meta name="description" content="Eight questions about the chores most people forget: air filter, smoke alarms, water heater, gutters and more. See how many are overdue at your house.">
+<meta property="og:title" content="How overdue is your house?">
+<meta property="og:description" content="Eight quick questions. See how many home chores have slipped, and what to do about each one.">
+<meta property="og:image" content="https://hemliapp.com/og-image.png">
+<link rel="canonical" href="https://hemliapp.com/quiz.html"><link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style-v2.css?v=8"><link rel="stylesheet" href="quiz.css?v=1">
+<script>document.documentElement.classList.add('js');</script>
+</head><body class="quiz-page">
+<header class="qwrap"><nav><a href="index.html"><svg class="mark draw" viewBox="0 0 512 512" width="34" height="34" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M97 235 241 105 313 168"/><path pathLength="1" d="M145 240V380q0 20 20 20H340q20 0 20-20V215l56 48"/><path class="ck" pathLength="1" d="M188 252 240 320 403 104"/></g></svg>Hemli</a><a href="new-home-checklist.html">Checklist</a><a href="gear.html">Supplies</a><a class="dl" href="https://apps.apple.com/app/apple-store/id6835571763?pt=129813299&amp;ct=quiz_web&amp;mt=8">Download</a></nav></header>
+
+<main class="qwrap" id="main">
+  <section id="start" class="screen on">
+    <p class="friend" id="friend" hidden></p>
+    <h1>How overdue is your house?</h1>
+    <p class="lead">Eight questions about the chores nobody remembers. Takes about a minute. Nothing is saved or sent anywhere.</p>
+    <button class="go" id="begin" type="button">Start the quiz</button>
+    <p class="muted">Based on the schedules most manufacturers and inspectors recommend.</p>
+  </section>
+
+  <section id="ask" class="screen" aria-live="polite">
+    <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0"><i id="fill"></i></div>
+    <p class="count" id="count">Question 1 of 8</p>
+    <div id="card" class="qcard">
+      <h2 id="q"></h2>
+      <p class="hint" id="hint"></p>
+      <div class="opts" id="opts"></div>
+    </div>
+    <button class="back" id="back" type="button">Back</button>
+  </section>
+
+  <section id="done" class="screen" aria-live="polite">
+    <p class="score-line"><span class="num" id="num">0</span><span class="of"> of 8 chores overdue</span></p>
+    <h2 id="verdict"></h2>
+    <p class="lead" id="sum"></p>
+    <ul class="rows" id="rows"></ul>
+    <div class="pitch">
+      <h3>Stop trying to remember all of this.</h3>
+      <p>Hemli has ready-made checklists for chores like these, with reminders on the right schedule. It is free to start, there is no account, and your list stays on your iPhone. Some checklists are part of Hemli Plus.</p>
+      <a class="badge" href="https://apps.apple.com/app/apple-store/id6835571763?pt=129813299&amp;ct=quiz_web&amp;mt=8"><img src="app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>
+    </div>
+    <div class="actions">
+      <button class="go alt" id="share" type="button">Send this to a friend</button>
+      <button class="back" id="again" type="button">Take it again</button>
+    </div>
+    <p class="muted" id="shared" role="status"></p>
+  </section>
+</main>
+<footer class="qwrap">&copy; 2026 Justin Bunker &middot; <a href="support.html">Support</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a></footer>
+<script src="quiz.js?v=1"></script>
+</body></html>

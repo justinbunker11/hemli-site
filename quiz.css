@@ -1,0 +1,50 @@
+/* "How overdue is your house?" quiz. Loaded after style-v2.css. */
+.quiz-page{--ease:cubic-bezier(.16,1,.3,1)}
+.qwrap{max-width:640px;margin:0 auto;padding:28px 22px 0}
+main.qwrap{padding-top:28px;padding-bottom:40px;min-height:70vh}
+footer.qwrap{padding-bottom:56px}
+.quiz-page h1{font-size:clamp(2.4rem,9vw,3.6rem);line-height:1.02;letter-spacing:-.02em;margin:18px 0 16px}
+.lead{font-size:1.12rem;color:var(--muted);margin:0 0 26px}
+.screen{display:none}
+.screen.on{display:block;animation:in .5s var(--ease)}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.go{font:inherit;font-weight:600;font-size:1.05rem;background:var(--fg);color:var(--bg);border:0;border-radius:999px;padding:15px 30px;cursor:pointer;transition:transform .15s ease-out}
+.go:active{transform:scale(.97)}
+.go.alt{background:transparent;color:var(--fg);border:1.5px solid var(--fg)}
+@media (prefers-color-scheme:dark){.go{background:var(--accent);color:#0d1310}.go.alt{background:transparent;color:var(--fg);border-color:var(--accent)}}
+.back{font:inherit;background:none;border:0;color:var(--muted);padding:10px 4px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.go:focus-visible,.back:focus-visible,.opt:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.friend{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:0 0 6px}
+
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .5s var(--ease)}
+.count{color:var(--muted);font-size:.92rem;margin:12px 0 18px}
+.qcard h2{font-size:1.7rem;line-height:1.2;margin:0 0 8px}
+.qcard.swap{animation:in .45s var(--ease)}
+.hint{color:var(--muted);margin:0 0 20px;font-size:.98rem}
+.opts{display:grid;gap:12px}
+.opt{display:block;width:100%;text-align:left;font:inherit;font-size:1.05rem;color:var(--fg);background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:16px 18px;cursor:pointer;transition:transform .15s ease-out,border-color .15s,background .15s;-webkit-tap-highlight-color:transparent}
+.opt:hover{border-color:var(--accent)}
+.opt:active{transform:scale(.98)}
+.opt.picked{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--card))}
+
+.score-line{margin:6px 0 0;display:flex;align-items:baseline;gap:10px}
+.num{font-family:Georgia,serif;font-size:clamp(5rem,26vw,8rem);line-height:1;font-weight:700;letter-spacing:-.04em;color:var(--rust)}
+.num.good{color:var(--accent)}
+.of{font-size:1.1rem;color:var(--muted)}
+#verdict{font-size:1.8rem;margin:6px 0 8px}
+.rows{list-style:none;margin:26px 0;padding:0}
+.rows li{display:grid;grid-template-columns:22px 1fr;gap:4px 14px;padding:14px 0;border-top:1px solid var(--line);opacity:0;transform:translateY(10px);animation:in .5s var(--ease) forwards;animation-delay:calc(var(--i)*70ms + 300ms)}
+.rows .dot{width:18px;height:18px;border-radius:50%;margin-top:5px;border:2px solid var(--accent)}
+.rows .late .dot{background:var(--rust);border-color:var(--rust)}
+.rows .soon .dot{background:var(--gold);border-color:var(--gold)}
+.rows .ok .dot{background:var(--accent);border-color:var(--accent)}
+.rows b{display:block}
+.rows span{color:var(--muted);font-size:.95rem;line-height:1.5}
+.pitch{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 24px 26px;margin:8px 0 24px}
+.pitch h3{font-family:Georgia,serif;font-size:1.4rem;margin:0 0 8px}
+.pitch p{margin:0 0 16px;color:var(--muted)}
+.badge{display:inline-block;line-height:0}
+.badge img{height:54px;width:auto;display:block}
+.actions{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+@media (prefers-reduced-motion:reduce){.screen.on,.qcard.swap,.rows li{animation:none;opacity:1;transform:none}.bar i{transition:none}}

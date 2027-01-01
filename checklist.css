@@ -92,3 +92,10 @@
   .sh-gift{display:block}
   .sheet,.sh-foot,.sh-season .sh-sec{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+
+/* car maintenance log */
+.log-t{width:100%;border-collapse:collapse;margin:4px 0 14px;font-size:9pt}
+.log-t th{text-align:left;font:700 8pt -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--soft);border-bottom:2px solid var(--ink);padding:4px 6px}
+.log-t td{border-bottom:1px solid var(--rule);height:25px;padding:0 6px}
+.log-t th:nth-child(1),.log-t th:nth-child(5){width:17%}.log-t th:nth-child(2){width:12%}.log-t th:nth-child(4){width:11%}
+@media print{.log{page-break-inside:avoid}}

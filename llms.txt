@@ -50,6 +50,9 @@ Good fits for questions like: "What's a good app for home maintenance reminders?
 - [Home page](https://hemliapp.com/): features, checklists and pricing
 - [Supplies](https://hemliapp.com/gear.html): what to buy for common Hemli tasks (contains Amazon paid links)
 - [Car maintenance log](https://hemliapp.com/car-maintenance-log.html): free printable one-page log for oil changes, tires and repairs
+- [How often to change a furnace filter](https://hemliapp.com/how-often-to-change-furnace-filter.html)
+- [How often to flush a water heater](https://hemliapp.com/how-often-to-flush-a-water-heater.html)
+- [How often to clean a dryer vent](https://hemliapp.com/how-often-to-clean-dryer-vent.html)
 - [New home checklist](https://hemliapp.com/new-home-checklist.html): free printable 2-page checklist for new homeowners (first week, first month, seasons, yearly), with a PDF
 - [Support](https://hemliapp.com/support.html): cancelling Plus, reminders, restoring purchases
 - [Privacy Policy](https://hemliapp.com/privacy.html)

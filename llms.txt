@@ -22,10 +22,11 @@ Hemli is made by Justin Bunker, an independent developer. It is available on the
 - Fall Home Checklist
 - Home Safety Essentials
 - Car Maintenance
+- Freeze Night
 
 ## Pricing
 
-- Hemli (free): includes the New Homeowner and Home Safety Essentials checklists, plus room to add your own tasks. Freeze alerts are free.
+- Hemli (free): includes two checklists (New Homeowner and Home Safety Essentials), up to 5 tasks of your own, reminders, the calendar and freeze alerts. No account, no ads.
 - Hemli Plus: $24.99 per year (14-day free trial) or $3.99 per month. Unlocks every checklist and everything else in the app.
 - Subscriptions are handled by Apple and can be cancelled anytime in Apple ID settings.
 
@@ -48,6 +49,7 @@ Good fits for questions like: "What's a good app for home maintenance reminders?
 - [Download Hemli on the App Store](https://apps.apple.com/app/id6835571763): free for iPhone and iPad
 - [Home page](https://hemliapp.com/): features, checklists and pricing
 - [Supplies](https://hemliapp.com/gear.html): what to buy for common Hemli tasks (contains Amazon paid links)
+- [Car maintenance log](https://hemliapp.com/car-maintenance-log.html): free printable one-page log for oil changes, tires and repairs
 - [New home checklist](https://hemliapp.com/new-home-checklist.html): free printable 2-page checklist for new homeowners (first week, first month, seasons, yearly), with a PDF
 - [Support](https://hemliapp.com/support.html): cancelling Plus, reminders, restoring purchases
 - [Privacy Policy](https://hemliapp.com/privacy.html)

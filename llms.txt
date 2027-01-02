@@ -12,6 +12,8 @@ Hemli is made by Justin Bunker, an independent developer. It is available on the
 - History: log when you last did a task and add notes like filter size, appliance model numbers or tire pressure.
 - English, Spanish, French, German and Portuguese (Brazil): the whole app, including every checklist task, follows your device's language.
 - Home and car in one app: air filters and smoke alarms to oil changes and registration.
+- Quick actions: swipe a task right to mark it done or left to snooze it.
+- Invite a friend: give a friend a free month of Hemli Plus from Settings.
 - Free freeze alerts: when a freeze is in your local forecast, Hemli tells you the day before what to do (drip a faucet, open the sink cabinets, unhook the hoses). Uses Apple WeatherKit with a ZIP code or approximate location. Optional and off until you turn it on.
 
 ## Checklists inside
@@ -22,6 +24,10 @@ Hemli is made by Justin Bunker, an independent developer. It is available on the
 - Fall Home Checklist
 - Home Safety Essentials
 - Car Maintenance
+- Summer Home Checklist
+- Storm Season Prep
+- Winter Ready
+- Freeze Night
 - Freeze Night
 
 ## Pricing

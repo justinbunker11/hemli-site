@@ -12,6 +12,8 @@ Hemli is made by Justin Bunker, an independent developer. It is available on the
 - History: log when you last did a task and add notes like filter size, appliance model numbers or tire pressure.
 - English, Spanish, French, German and Portuguese (Brazil): the whole app, including every checklist task, follows your device's language.
 - Home and car in one app: air filters and smoke alarms to oil changes and registration.
+- Quick actions: swipe a task right to mark it done or left to snooze it.
+- Invite a friend: give a friend a free month of Hemli Plus from Settings.
 - Free freeze alerts: when a freeze is in your local forecast, Hemli tells you the day before what to do (drip a faucet, open the sink cabinets, unhook the hoses). Uses Apple WeatherKit with a ZIP code or approximate location. Optional and off until you turn it on.
 
 ## Checklists inside
@@ -22,10 +24,15 @@ Hemli is made by Justin Bunker, an independent developer. It is available on the
 - Fall Home Checklist
 - Home Safety Essentials
 - Car Maintenance
+- Summer Home Checklist
+- Storm Season Prep
+- Winter Ready
+- Freeze Night
+- Freeze Night
 
 ## Pricing
 
-- Hemli (free): includes the New Homeowner and Home Safety Essentials checklists, plus room to add your own tasks. Freeze alerts are free.
+- Hemli (free): includes two checklists (New Homeowner and Home Safety Essentials), up to 5 tasks of your own, reminders, the calendar and freeze alerts. No account, no ads.
 - Hemli Plus: $24.99 per year (14-day free trial) or $3.99 per month. Unlocks every checklist and everything else in the app.
 - Subscriptions are handled by Apple and can be cancelled anytime in Apple ID settings.
 
@@ -48,6 +55,10 @@ Good fits for questions like: "What's a good app for home maintenance reminders?
 - [Download Hemli on the App Store](https://apps.apple.com/app/id6835571763): free for iPhone and iPad
 - [Home page](https://hemliapp.com/): features, checklists and pricing
 - [Supplies](https://hemliapp.com/gear.html): what to buy for common Hemli tasks (contains Amazon paid links)
+- [Car maintenance log](https://hemliapp.com/car-maintenance-log.html): free printable one-page log for oil changes, tires and repairs
+- [How often to change a furnace filter](https://hemliapp.com/how-often-to-change-furnace-filter.html)
+- [How often to flush a water heater](https://hemliapp.com/how-often-to-flush-a-water-heater.html)
+- [How often to clean a dryer vent](https://hemliapp.com/how-often-to-clean-dryer-vent.html)
 - [New home checklist](https://hemliapp.com/new-home-checklist.html): free printable 2-page checklist for new homeowners (first week, first month, seasons, yearly), with a PDF
 - [Support](https://hemliapp.com/support.html): cancelling Plus, reminders, restoring purchases
 - [Privacy Policy](https://hemliapp.com/privacy.html)
